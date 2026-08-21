@@ -1191,6 +1191,11 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   /* Mobile-Specific Removals Requested by User */
+  #registration,
+  #registration + .spacious-divider {
+    display: none !important;
+  }
+
   .mobile-hide-badge {
     display: none !important;
   }
