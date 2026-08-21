@@ -1020,19 +1020,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* 16. MOBILE STICKY ACTION BAR (< 768px) */
 .mobile-sticky-bar {
-  display: none;
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  z-index: 999;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-top: 1px solid var(--border-subtle);
-  padding: 10px 16px;
-  padding-bottom: calc(10px + env(safe-area-inset-bottom));
-  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+  display: none !important;
 }
 
 .sticky-bar-content {
@@ -1193,10 +1181,10 @@ h1, h2, h3, h4, h5, h6 {
     display: none;
   }
   .mobile-sticky-bar {
-    display: block;
+    display: none !important;
   }
   body {
-    padding-bottom: 75px;
+    padding-bottom: 0;
   }
   .services-grid {
     grid-template-columns: 1fr;
